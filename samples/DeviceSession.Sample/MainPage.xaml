@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DeviceSession.Sample.MainPage"
+             Title="Device Session">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+            <Label Text="Plugin.Maui.DeviceSession"
+                   FontSize="26"
+                   FontAttributes="Bold" />
+            <Label x:Name="PlatformLabel"
+                   Text="Platform: unknown"
+                   TextColor="{AppThemeBinding Light=#555555, Dark=#BBBBBB}" />
+
+            <Label Text="Device identity" FontAttributes="Bold" />
+            <Label x:Name="IdentityLabel" LineBreakMode="WordWrap" />
+
+            <Label Text="Installation" FontAttributes="Bold" />
+            <Label x:Name="InstallationLabel" LineBreakMode="WordWrap" />
+
+            <Label Text="Session" FontAttributes="Bold" />
+            <Label x:Name="SessionLabel" LineBreakMode="WordWrap" />
+
+            <Label Text="Control" FontAttributes="Bold" />
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="8" RowDefinitions="Auto,Auto,Auto" RowSpacing="8">
+                <Button Text="Refresh" Clicked="OnRefreshClicked" />
+                <Button Grid.Column="1" Text="Start session" Clicked="OnStartClicked" />
+                <Button Grid.Row="1" Text="End session" Clicked="OnEndClicked" />
+                <Button Grid.Row="1" Grid.Column="1" Text="Simulate timeout" Clicked="OnSimulateTimeoutClicked" />
+                <Button Grid.Row="2" Grid.ColumnSpan="2" Text="Reset installation" Clicked="OnResetClicked" />
+            </Grid>
+
+            <HorizontalStackLayout Spacing="12">
+                <Switch x:Name="LoggingSwitch" IsToggled="True" Toggled="OnLoggingToggled" />
+                <Label Text="Enable logging" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+
+            <Label Text="Log" FontAttributes="Bold" />
+            <Border Stroke="{AppThemeBinding Light=#DDDDDD, Dark=#444444}"
+                    StrokeThickness="1"
+                    Padding="12"
+                    StrokeShape="RoundRectangle 8">
+                <Label x:Name="LogLabel"
+                       Text="Logging is enabled."
+                       FontSize="12"
+                       LineBreakMode="WordWrap" />
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
