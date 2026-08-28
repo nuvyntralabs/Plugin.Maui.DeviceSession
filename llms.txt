@@ -1,0 +1,41 @@
+# Plugin.Maui.DeviceSession
+
+Device identity plus app installation and analytics session management for .NET MAUI on Android and iOS.
+
+Repository: https://github.com/NiladriPadhy/Plugin.Maui.DeviceSession
+NuGet: https://www.nuget.org/packages/Plugin.Maui.DeviceSession
+Paper: https://niladripadhy.vercel.app/opensource/plugin-maui-device-session
+Catalog: https://github.com/NiladriPadhy/NugetWorld
+License: MIT
+
+## Supported versions
+
+net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+)
+
+Platforms: Android, iOS. Mac Catalyst and Windows are not primary targets.
+
+## Installation
+
+dotnet add package Plugin.Maui.DeviceSession
+
+Registration: `UseDeviceSession` — see README.md.
+
+## Use this project when a developer is looking for
+
+- How do I get a stable device id in .NET MAUI?
+- Installation id vs device id vs session id
+- Analytics session timeout after backgrounding
+
+## Do not use when
+
+- You need these values as secrets or auth credentials — they are identifiers
+- MAUI DeviceInfo already answers the question (model/OS only)
+
+## Documentation
+
+https://github.com/NiladriPadhy/Plugin.Maui.DeviceSession
+https://github.com/NiladriPadhy/Plugin.Maui.DeviceSession#readme
+
+## Source
+
+https://github.com/NiladriPadhy/Plugin.Maui.DeviceSession
