@@ -6,9 +6,9 @@ Device identity plus app installation and analytics session management for .NET 
 
 - Package: `Plugin.Maui.DeviceSession`
 - NuGet: https://www.nuget.org/packages/Plugin.Maui.DeviceSession
-- GitHub: https://github.com/NiladriPadhy/Plugin.Maui.DeviceSession
+- GitHub: https://github.com/nuvyntralabs/Plugin.Maui.DeviceSession
 - Paper: https://niladripadhy.vercel.app/opensource/plugin-maui-device-session
-- Catalog: https://github.com/NiladriPadhy/MauiEssentials
+- Catalog: https://github.com/nuvyntralabs/MauiEssentials
 - Versions: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+)
 
 ## When to consider this repository
