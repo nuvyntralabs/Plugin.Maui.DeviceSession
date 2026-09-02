@@ -50,4 +50,11 @@ public sealed class DeviceSessionOptions
 	/// Default is <c>true</c>.
 	/// </summary>
 	public bool ResumeSessionAcrossProcessRestarts { get; set; } = true;
+
+	/// <summary>
+	/// When <c>true</c>, identifiers are stored in MAUI <c>SecureStorage</c> instead of
+	/// <c>Preferences</c>. Default is <c>false</c>. Use this for high-assurance apps;
+	/// identifiers are still not secrets, but they are harder to tamper with.
+	/// </summary>
+	public bool UseSecureStorage { get; set; }
 }

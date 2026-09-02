@@ -15,14 +15,21 @@ public static class DeviceSession
 	/// <summary>
 	/// Creates a new instance using MAUI <c>Preferences</c>, <c>DeviceInfo</c>, and <c>AppInfo</c>.
 	/// </summary>
-	public static IDeviceSession Create(DeviceSessionOptions? options = null) =>
-		new DeviceSessionImplementation(
-			options ?? new DeviceSessionOptions(),
-			new PreferencesDeviceSessionStore(),
+	public static IDeviceSession Create(DeviceSessionOptions? options = null)
+	{
+		options ??= new DeviceSessionOptions();
+		IDeviceSessionStore store = options.UseSecureStorage
+			? new SecureStorageDeviceSessionStore()
+			: new PreferencesDeviceSessionStore();
+
+		return new DeviceSessionImplementation(
+			options,
+			store,
 			SystemClock.Instance,
 			new MauiAppVersionProvider(),
 			new MauiHardwareInfoProvider(),
 			new PlatformDeviceIdProvider());
+	}
 
 	/// <summary>
 	/// Replaces the shared instance. Intended for tests and custom implementations.

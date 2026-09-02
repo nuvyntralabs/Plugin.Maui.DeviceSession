@@ -33,8 +33,12 @@ builder
         options.SessionTimeout = TimeSpan.FromMinutes(30);
         options.StartSessionOnInitialize = true;
         options.ResumeSessionAcrossProcessRestarts = true;
+        // Optional: store identifiers in SecureStorage instead of Preferences.
+        // options.UseSecureStorage = true;
     });
 ```
+
+Device, install, and session IDs are identifiers, not secrets. The default store is MAUI `Preferences`, which is tamperable on a rooted or jailbroken device. Set `UseSecureStorage = true` when the host needs a higher-assurance store.
 
 Resolve `IDeviceSession` from dependency injection, or use `DeviceSession.Current`.
 
@@ -81,7 +85,7 @@ session.ResetInstallation();
 | Id | Lifetime | Android | iOS |
 | --- | --- | --- | --- |
 | `DeviceId` | Device / vendor scoped | `Settings.Secure.ANDROID_ID` | `UIDevice.IdentifierForVendor` |
-| `InstallationId` | This app install | GUID in `Preferences` | GUID in `Preferences` |
+| `InstallationId` | This app install | GUID in `Preferences` (or `SecureStorage` when `UseSecureStorage` is `true`) | Same |
 | `SessionId` | Until background timeout (default 30 min) | Same | Same |
 
 Android `ANDROID_ID` is scoped to your app signing key (Android 8+) and changes after factory reset or a signing-key change.
