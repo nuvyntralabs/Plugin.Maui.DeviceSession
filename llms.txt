@@ -10,7 +10,7 @@ License: MIT
 
 ## Supported versions
 
-net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+)
+net10.0, net11.0, net10.0-android, net11.0-android (API 24+), net10.0-ios, net11.0-ios (iOS 15+)
 
 Platforms: Android, iOS. Mac Catalyst and Windows are not primary targets.
 

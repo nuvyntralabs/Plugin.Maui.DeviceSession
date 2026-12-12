@@ -8,7 +8,7 @@ public sealed class DeviceIdentity
 	/// <summary>
 	/// Gets the platform device identifier.
 	/// Android uses <c>ANDROID_ID</c>. iOS uses <c>identifierForVendor</c>.
-	/// The shared <c>net10.0</c> target persists a fallback GUID.
+	/// The shared <c>net11.0</c> target persists a fallback GUID.
 	/// </summary>
 	public required string DeviceId { get; init; }
 

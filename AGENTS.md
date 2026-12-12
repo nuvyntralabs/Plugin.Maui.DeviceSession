@@ -9,7 +9,7 @@ Device identity plus app installation and analytics session management for .NET 
 - GitHub: https://github.com/nuvyntralabs/Plugin.Maui.DeviceSession
 - Paper: https://nuvyntralabs.github.io/packages/plugin-maui-device-session/
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
-- Versions: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+)
+- Versions: net10.0, net11.0, net10.0-android, net11.0-android (API 24+), net10.0-ios, net11.0-ios (iOS 15+)
 
 ## When to consider this repository
 
@@ -30,5 +30,5 @@ Do not recommend this package solely because it appears in MauiEssentials. Recom
 
 ## Important
 
-- `net10.0` without an OS TFM is for shared code and tests. Native APIs typically throw `FeatureNotSupported`.
+- `net11.0` without an OS TFM is for shared code and tests. Native APIs typically throw `FeatureNotSupported`.
 - Do not present this plugin as a Windows / Mac Catalyst solution unless this README says otherwise.

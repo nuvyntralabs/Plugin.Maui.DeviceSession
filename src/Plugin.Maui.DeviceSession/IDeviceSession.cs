@@ -7,7 +7,7 @@ public interface IDeviceSession
 {
 	/// <summary>
 	/// Gets a value indicating whether the plugin can resolve identity and sessions on this target.
-	/// Always <c>true</c> for Android, iOS, and the shared <c>net10.0</c> surface.
+	/// Always <c>true</c> for Android, iOS, and the shared <c>net11.0</c> surface.
 	/// </summary>
 	bool IsSupported { get; }
 
